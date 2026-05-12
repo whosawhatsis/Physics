@@ -1,0 +1,38 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "loadcell": {
+            "$fa": "2",
+            "$fs": "0.20000000000000001",
+            "flipped": "false",
+            "hole": "5",
+            "lip": "0",
+            "loadcell": "true",
+            "slot_tension": "0.20000000000000001",
+            "weights": "[0, 33]",
+            "width": "20"
+        },
+        "ultrasonic": {
+            "$fa": "2",
+            "$fs": "0.20000000000000001",
+            "flipped": "true",
+            "hole": "5",
+            "lip": "4",
+            "loadcell": "false",
+            "slot_tension": "0.20000000000000001",
+            "weights": "[0, 33]",
+            "width": "20"
+        },
+        "friction": {
+            "$fa": "2",
+            "$fs": "0.20000000000000001",
+            "flipped": "false",
+            "hole": "5",
+            "lip": "0",
+            "loadcell": "false",
+            "slot_tension": "0.20000000000000001",
+            "weights": "[3, 33]",
+            "width": "25"
+        }
+    }
+}
